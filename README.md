@@ -35,6 +35,9 @@ Ana dosyayı çalıştırmak için terminale **"src/gorsel_olusturma.py"** yazı
 
 **ppm_gorsel_olustur:** Asıl görseli oluşturan, kullanıcının desen seçeneğini alan kısmın hepsi bu fonksiyonun içindedir. Bu kısımda iilk olarak kullanıcıdan seçim değeri alınır. Ardından yükseklik, genişlik ve kullanılacak renklerin RGB değerleri alınır. Ardından kullanıcının seçtiği değerlere göre desen çizilir. Görsel oluşturma işlemi tamamlandıktan sonra kullanıcıya yeni bir görsel oluşturmak isteyip istemediği sorulur. Program buna göre sonlandırılır. renk_secme fonksiyonunda olduğu gibi burada da alınan değerlerde try-except yapısı kullanılmıştır. 
 
+## Algoritmanın Mantığı
+Kullanıcıdan aldığı desen ve renk seçimleri ile beraber bir görsel oluşturur. 
+
 
 
 
