@@ -36,7 +36,10 @@ Ana dosyayı çalıştırmak için terminale **"src/gorsel_olusturma.py"** yazı
 **ppm_gorsel_olustur:** Asıl görseli oluşturan, kullanıcının desen seçeneğini alan kısmın hepsi bu fonksiyonun içindedir. Bu kısımda iilk olarak kullanıcıdan seçim değeri alınır. Ardından yükseklik, genişlik ve kullanılacak renklerin RGB değerleri alınır. Ardından kullanıcının seçtiği değerlere göre desen çizilir. Görsel oluşturma işlemi tamamlandıktan sonra kullanıcıya yeni bir görsel oluşturmak isteyip istemediği sorulur. Program buna göre sonlandırılır. renk_secme fonksiyonunda olduğu gibi burada da alınan değerlerde try-except yapısı kullanılmıştır. 
 
 ## Algoritmanın Mantığı
-Kullanıcıdan aldığı desen ve renk seçimleri ile beraber bir görsel oluşturur. 
+kullanıcıdan aldığı desen türü, boyut ve iki RGB rengine göre P3 (ASCII) PPM formatında piksel tabanlı görseller üretir. renk_secme fonksiyonu her renk kanalı için 0–255 aralığında tam sayı doğrulaması yaparken, ppm_gorsel_olustur fonksiyonu PPM başlığını oluşturup iç içe döngülerle piksel renklerini hesaplar ve ciktigorsel.ppm dosyasına yazar. Satranç tahtası, yatay iki renkli bayrak, yatay gradyan, çapraz çizgi ve çapraz örüntü olmak üzere beş farklı desen seçeneği sunar ve döngü sayesinde art arda görsel üretilmesini sağlar. 
+
+## Örnek Çalıştırma
+
 
 
 
