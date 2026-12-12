@@ -39,6 +39,38 @@ Ana dosyayı çalıştırmak için terminale **"src/gorsel_olusturma.py"** yazı
 kullanıcıdan aldığı desen türü, boyut ve iki RGB rengine göre P3 (ASCII) PPM formatında piksel tabanlı görseller üretir. renk_secme fonksiyonu her renk kanalı için 0–255 aralığında tam sayı doğrulaması yaparken, ppm_gorsel_olustur fonksiyonu PPM başlığını oluşturup iç içe döngülerle piksel renklerini hesaplar ve ciktigorsel.ppm dosyasına yazar. Satranç tahtası, yatay iki renkli bayrak, yatay gradyan, çapraz çizgi ve çapraz örüntü olmak üzere beş farklı desen seçeneği sunar ve döngü sayesinde art arda görsel üretilmesini sağlar. 
 
 ## Örnek Çalıştırma
+===================================================
+=== PPM Görsel Oluşturucu (Pixel Art Generator) ===
+===================================================
+Desen seçenekleri: 
+1) Satranç Tahtası Deseni
+2) Renkli Bayrak (2 Yatay Çizgi) Deseni
+3) İki Renk Arası Gradyan (Geçiş) Deseni
+4) Çapraz Çizgi Deseni
+5) Çapraz Örüntü Deseni
+
+Desen numarasını seçiniz (1, 2, 3, 4, 5): 5
+
+Görsel yüksekliğini (pixel) giriniz: 50
+
+Görsel genişliğini (pixel) giriniz: 50
+
+1. Renk için rgb değerlerini giriniz(0-255): 
+Kırmızı (R): 130
+Yeşil (G): 238
+Mavi (B): 128
+
+2. Renk için rgb değerlerini giriniz(0-255): 
+Kırmızı (R): 255
+Yeşil (G): 105
+Mavi (B): 180
+
+'ciktigorsel.ppm' başarıyla oluşturuldu!
+
+Başka bir görsel oluşturmak ister msiniz? (e/h): h
+Program sonlandırılıyor.
+
+
 
 
 
