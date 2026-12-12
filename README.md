@@ -70,6 +70,8 @@ Mavi (B): 180
 Başka bir görsel oluşturmak ister msiniz? (e/h): h
 Program sonlandırılıyor.
 
+![Örnek Çıktı](assets/ciktigorsel_ornek.png)
+
 
 
 
